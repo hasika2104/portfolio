@@ -30,8 +30,6 @@
     }
   ],
   "rewrites": [
-    { "source": "/resumes/(.*)", "destination": "/resumes/$1" },
-    { "source": "/assets/(.*)", "destination": "/assets/$1" },
-    { "source": "/((?!assets/|resumes/|favicon\\.svg|robots\\.txt).*)", "destination": "/index.html" }
+    { "source": "/(.*)", "destination": "/index.html" }
   ]
 }
